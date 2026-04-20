@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Andrilaine Cristine</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #fcfaf8; 
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .fonte-titulo { font-family: 'Playfair Display', serif; }
+        
+        .folha-a4 {
+            width: 210mm;
+            min-height: 297mm;
+            background-color: #ffffff;
+            margin: 20px auto;
+            position: relative;
+            box-sizing: border-box;
+            border-top: 12px solid #3d2b1f; 
+            box-shadow: 0 0 40px rgba(0,0,0,0.05);
+        }
+
+        .qr-wrapper {
+            border: 2px solid #3d2b1f;
+            padding: 10px;
+            background: #fff;
+            display: inline-block;
+            position: relative;
+        }
+        .qr-wrapper::after {
+            content: 'PORTFÓLIO';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 8px;
+            letter-spacing: 2px;
+            font-weight: 800;
+            color: #3d2b1f;
+        }
+
+        @media print {
+            @page { margin: 0; size: A4; }
+            body { background-color: #ffffff; margin: 0; padding: 0; }
+            .folha-a4 { margin: 0; box-shadow: none; border: none; }
+        }
+
+        .section-line {
+            height: 1px;
+            background: linear-gradient(to right, #3d2b1f 0%, #eeedea 100%);
+            margin-bottom: 0.8rem;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Página 1: Frente -->
+    <div class="folha-a4 p-[15mm] flex flex-col">
+        
+        <header class="flex flex-col items-center text-center mb-12 border-b-2 border-[#3d2b1f]/5 pb-12">
+            <div class="flex-grow">
+                <h1 class="fonte-titulo text-6xl font-bold text-[#3d2b1f] tracking-tight mb-2">Andrilaine Cristine</h1>
+                <h2 class="text-sm text-[#d4af37] font-bold uppercase tracking-[0.5em] mb-6">Designer Gráfico & Criativa</h2>
+                
+                <div class="flex flex-wrap justify-center gap-x-10 gap-y-3 text-[12px] text-gray-500 font-medium">
+                    <span class="flex items-center gap-2">📍 Rua Juvenal Lamartine, Santa Rita</span>
+                    <span class="flex items-center gap-2">📞 (83) 99143-4390</span>
+                    <span class="flex items-center gap-2">✉️ andrilainecristinedesigner@gmail.com</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-12 gap-12 flex-grow">
+            
+            <div class="col-span-4 flex flex-col gap-10">
+                
+                <section>
+                    <h3 class="text-[12px] font-bold text-[#3d2b1f] mb-2 uppercase tracking-widest text-right">Perfil Profissional</h3>
+                    <div class="section-line"></div>
+                    <p class="text-[12px] leading-relaxed text-gray-600 text-justify">
+                        Focada em transformar ideias em realidade visual. Com formação técnica em informática e curso superior em Design, atuo de forma freelance criando identidades que comunicam e resolvem problemas de negócio de forma criativa.
+                    </p>
+                </section>
+
+                <section>
+                    <h3 class="text-[12px] font-bold text-[#3d2b1f] mb-2 uppercase tracking-widest text-right">Especialidades</h3>
+                    <div class="section-line"></div>
+                    <div class="space-y-4 text-[12px]">
+                        <div>
+                            <p class="font-bold text-gray-800">Design & Branding</p>
+                            <p class="text-gray-500">Identidade visual, materiais para redes sociais, artes promocionais e diagramação.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-800">Ferramentas</p>
+                            <p class="text-gray-500 italic">Figma, Canva Avançado, Pacote Office (Excel/Word) e suporte técnico em TI.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h3 class="text-[12px] font-bold text-[#3d2b1f] mb-2 uppercase tracking-widest text-right">Formação</h3>
+                    <div class="section-line"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-[12px] font-bold text-gray-800 uppercase">Design Gráfico</h4>
+                            <p class="text-[11px] text-gray-500">Estácio • Graduação em curso</p>
+                        </div>
+                        <div>
+                            <h4 class="text-[12px] font-bold text-gray-800 uppercase">Técnico em Informática</h4>
+                            <p class="text-[11px] text-gray-500">IFPB Santa Rita • 2023</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h3 class="text-[12px] font-bold text-[#3d2b1f] mb-2 uppercase tracking-widest text-right">Cursos</h3>
+                    <div class="section-line"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-[12px] font-bold text-gray-800 uppercase">Canva Avançado</h4>
+                            <p class="text-[11px] text-gray-500">Hashtag Treinamentos</p>
+                        </div>
+                        <div>
+                            <h4 class="text-[12px] font-bold text-gray-800 uppercase">Pacote Office Pro</h4>
+                            <p class="text-[11px] text-gray-500">Hashtag Treinamentos</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="col-span-8 flex flex-col gap-10 pl-8 border-l border-gray-100 relative">
+                
+                <section>
+                    <h3 class="text-[12px] font-bold text-[#3d2b1f] mb-2 uppercase tracking-widest">Experiência Freelance</h3>
+                    <div class="section-line"></div>
+                    
+                    <div class="space-y-10">
+                        
+                        <div>
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h4 class="text-[15px] font-bold text-gray-900 uppercase tracking-wide">Elegance Store</h4>
+                                <span class="text-[10px] font-bold text-gray-400">Projetos Ativos</span>
+                            </div>
+                            <p class="text-[12px] text-gray-500 mb-4 italic">Design & Gestão de Vitrine Digital</p>
+                            <p class="text-[12px] text-gray-600 leading-relaxed">
+                                Atuação pontual na criação de materiais visuais para campanhas de moda. Sou responsável por traduzir a estética da loja em artes para o Instagram que facilitam o processo de venda e o atendimento via WhatsApp.
+                            </p>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h4 class="text-[15px] font-bold text-gray-900 uppercase tracking-wide">Supermercado Santo Antônio</h4>
+                                <span class="text-[10px] font-bold text-gray-400">Demandas Pontuais</span>
+                            </div>
+                            <p class="text-[12px] text-gray-500 mb-4 italic">Design Promocional de Varejo</p>
+                            <p class="text-[12px] text-gray-600 leading-relaxed">
+                                Desenvolvimento de comunicação visual focada em ofertas rápidas. O objetivo é criar peças limpas e atrativas que geram impacto imediato no fluxo de clientes da loja.
+                            </p>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h4 class="text-[15px] font-bold text-gray-900 uppercase tracking-wide">Farmácia Vitória</h4>
+                                <span class="text-[10px] font-bold text-gray-400">Freelance</span>
+                            </div>
+                            <p class="text-[12px] text-gray-500 mb-4 italic">Identidade Visual & Informativos</p>
+                            <p class="text-[12px] text-gray-600 leading-relaxed">
+                                Criação de suporte visual para divulgação de serviços e produtos de saúde, prezando pela clareza e confiança na comunicação com o cliente final.
+                            </p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <div class="mt-auto pt-10 flex items-end justify-between">
+                    <div class="max-w-[300px]">
+                        <p class="text-[11px] font-medium text-[#3d2b1f] mb-1">DIFERENCIAL</p>
+                        <p class="text-[11px] text-gray-500 leading-relaxed">
+                            Minha meta é entregar um design que não seja apenas bonito, mas que seja pontual e eficaz, ajudando o parceiro a vender mais e melhor.
+                        </p>
+                    </div>
+
+                    <div class="qr-code-section text-center">
+                        <div class="qr-wrapper shadow-lg">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://andrilaine-ramos.duckdns.org" 
+                                 alt="QR Code Portfólio" 
+                                 class="w-[80px] h-[80px]">
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>           
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
